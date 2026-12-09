@@ -1,1 +1,1 @@
-
+GymFlow V6 preview. Includes 12 original generated demonstration image panels. Other exercises use Photos search. History > Import backup (merge) safely adds records from your private JSON; never upload JSON to public GitHub. Coach is offline rule-based, not generative AI. Test on a separate browser before updating your live app.
